@@ -1,0 +1,80 @@
+/* Sayfa genel ayarları */
+body {
+  background-color: #f4f6f8;
+  font-family: Arial, sans-serif;
+  margin: 40px;
+}
+
+/* Başlık stili */
+h1 {
+  color: #1e3a8a;
+  text-align: center;
+  font-size: 45px;
+}
+
+/* Paragraf stili */
+p {
+  color: #333333;
+  font-size: 20px;
+  line-height: 1.5;
+}
+
+/* Kutu (div) tasarımı */
+.kutu {
+  background-color: red;
+  border: 8px solid cyan;
+  border-radius: 8px;
+  padding: 20px;
+  max-width: 500px;
+  margin: 20px auto;
+  font-size: 25px;
+}
+
+/* Buton tasarımı */
+.buton {
+  background-color: #2563eb;
+  color: red;
+  padding: 10px 20px;
+  border: 5px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* Fare üzerine gelince buton rengi */
+.buton:hover {
+  background-color: #1d4ed8;
+}
+
+/* Renk değiştiren yazı sınıfı */
+.degisken {
+  animation: color-change 3s infinite;
+  font-weight: bold;
+}
+
+/* Animasyonun renk geçiş adımları */
+@keyframes color-change {
+  0% {
+    color: orangered;
+  }
+  17% {
+    color: yellow;
+  }
+  33% {
+    color: lime;
+  }
+  50% {
+    color: cyan;
+  }
+  67% {
+    color: blue;
+  }
+  83% {
+    color: magenta;
+  }
+  100% {
+    color: pink;
+  }
+}
+.gif-alani {
+  max-width: 350px;
+  margin-top: 20px;
