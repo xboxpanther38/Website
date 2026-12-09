@@ -18,6 +18,10 @@ def website():
             <h1>67!</h1>
             <p>Ronaldo portekizlidir</p>
             <h2>Messi kötüdür</h2>
+            <span>67 sayısını severim</span>
+            <div class="gif-alani">
+                <div class="tenor-gif-embed" data-postid="9943457115774082092" data-share-method="host" data-aspect-ratio="1.25" data-width="100%"><a href="https://tenor.com/view/cat-gif-9943457115774082092">Cat GIF</a>from <a href="https://tenor.com/search/cat-gifs">Cat GIFs</a></div> <script type="text/javascript" async src="https://tenor.com/embed.js"></script>
+
             <ul>
                 <li>Discord botum gif atar</li>
                 <li>ve oyun önerir</li>
